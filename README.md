@@ -1,6 +1,16 @@
 # Vita Toolbox
 
-A Streamlit collection of small image, video, text, and download utilities.
+**Live demo:** <https://ataturhan21.github.io/Vita/> (a recorded run of the tools)
+
+A Streamlit collection of small image, video, text, and download utilities. See [what is proven, and what is not](docs/what-is-proven.md).
+
+## Start with 1 command
+
+```bash
+./start.sh
+```
+
+It opens the app at `http://localhost:8501`. It needs [uv](https://docs.astral.sh/uv/getting-started/installation/) and an internet connection for the packages. `./start.sh --check` starts the app, tries the tools on made-up input, and stops it. On Windows, run it in Git Bash or WSL.
 
 ## Included tools
 
@@ -9,11 +19,11 @@ A Streamlit collection of small image, video, text, and download utilities.
 | Image editor        | Color and sharpness adjustments, rotation, resizing, flips, filters, and optional remove.bg integration |
 | Video editor        | Upload a video, adjust playback speed, preview the processed MP4, and download it                       |
 | Spelling correction | TextBlob-based text correction                                                                          |
-| YouTube downloader  | Download a supported YouTube watch or shorts URL to the machine running the app                         |
+| YouTube downloader  | Tries to download a YouTube watch or shorts URL to the machine running the app; no download is recorded |
 
 The current repository contains these 4 pages. It does not include a PDF conversion page or a voice-cloning implementation.
 
-## Run locally
+## Run with Poetry
 
 The original instructions use Python 3.10.10 and Poetry 1.4.0. The supported Python range and original dependencies are recorded in [`pyproject.toml`](pyproject.toml) and `poetry.lock`.
 
